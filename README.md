@@ -175,6 +175,22 @@ To install the full Agent Plugin with its bundled Skills, open **Powers** →
 `https://github.com/klingai-tech/claude-plugin-cn`. Kiro reads the root
 `plugin.json` and `mcp.json`; see the [Kiro install guide](https://kiro.dev/docs/powers/installation/).
 
+### Kimi Work
+
+Kimi Work's Plugin Builder can import public plugin repositories and convert
+supported agent-plugin manifests into a personal Kimi plugin. In Kimi Work,
+choose **Custom plugin** in the plugin marketplace or invoke **Plugin Builder**,
+then provide `https://github.com/klingai-tech/claude-plugin-cn`. After
+conversion, verify that the `kling-ai` MCP server uses
+`https://klingai.com/mcp/plugin` and authorize with your China Kling account. A
+read-only account query can confirm the connection; image and video generation
+uses China Kling credits.
+
+Personal imports are not entries in Kimi's official marketplace. After basic
+testing, open the plugin details and use the feedback control to apply for
+official marketplace publication. See Kimi's guides for [importing a plugin](https://www.kimi.ai/help/plugins-and-skills/create)
+and [requesting marketplace publication](https://www.kimi.ai/help/plugins-and-skills/publish).
+
 ### Antigravity CLI
 
 **Direct GitHub install:** Install this existing Agent Plugin without a separate marketplace listing by running `agy plugin install https://github.com/klingai-tech/claude-plugin-cn`, then authorize with your China Kling account. The package includes the root `plugin.json`, `mcp.json`, and Skills; generation uses China Kling credits.
