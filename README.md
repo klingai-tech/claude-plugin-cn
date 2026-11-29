@@ -33,6 +33,16 @@ claude
 
 Claude Code 2.1.292 及以上版本也可以用 `claude plugin install kling-ai-cn --marketplace klingai-tech/claude-plugin-cn` 一次完成添加市场和安装。
 
+### Qwen Code
+
+Qwen Code 支持把 Claude Code Marketplace 插件安装为扩展：
+
+```bash
+qwen extensions install klingai-tech/claude-plugin-cn:kling-ai-cn
+```
+
+安装后重启 Qwen Code，打开 `/mcp`，用可灵中国区账号为 `kling-ai` 服务完成 OAuth 授权。Qwen Code 会转换插件中的 HTTP MCP 配置，并支持远程 MCP 的 OAuth 发现；生成任务消耗中国区可灵灵感值。详见 [Qwen Code 扩展指南](https://qwenlm.github.io/qwen-code-docs/en/users/extension/introduction/)和 [MCP OAuth 指南](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/)。
+
 ### 第一次使用
 
 - **检查连接** · “帮我查看当前可灵账号、可用模型和灵感值余额。”
