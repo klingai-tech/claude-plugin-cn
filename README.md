@@ -8,6 +8,8 @@
 
 其他 MCP 客户端（Claude、ChatGPT、Codex、Cursor、VS Code、Gemini CLI 等）的分步接入说明，见 [mcp.tc 社区页面](https://mcp.tc/i/kling-ai-china)。
 
+支持 Agent Plugins 的客户端可使用[中国区插件目录页](https://agent-plugins.directory/klingai-tech/kling-ai-cn-plugin)，查看安装方式和清单信息。
+
 [![Kling AI (China) on mcp.tc](https://mcp.tc/i/kling-ai-china/badge.svg)](https://mcp.tc/i/kling-ai-china)
 
 ## 快速开始
