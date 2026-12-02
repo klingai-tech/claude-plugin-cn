@@ -11,6 +11,7 @@
 支持 Agent Plugins 的客户端可使用[中国区插件目录页](https://agent-plugins.directory/klingai-tech/kling-ai-cn-plugin)，查看安装方式和清单信息。
 
 [![Kling AI (China) on mcp.tc](https://mcp.tc/i/kling-ai-china/badge.svg)](https://mcp.tc/i/kling-ai-china)
+[![可灵 AI 中国区连接器在 Glama 的评分](https://glama.ai/mcp/connectors/io.github.klingai-dev/kling-ai-cn/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.klingai-dev/kling-ai-cn)
 
 ## 快速开始
 
@@ -44,6 +45,16 @@ qwen extensions install klingai-tech/claude-plugin-cn:kling-ai-cn
 ```
 
 安装后重启 Qwen Code，打开 `/mcp`，用可灵中国区账号为 `kling-ai` 服务完成 OAuth 授权。Qwen Code 会转换插件中的 HTTP MCP 配置，并支持远程 MCP 的 OAuth 发现；生成任务消耗中国区可灵灵感值。详见 [Qwen Code 扩展指南](https://qwenlm.github.io/qwen-code-docs/en/users/extension/introduction/)和 [MCP OAuth 指南](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/)。
+
+### Gemini CLI
+
+在终端安装国内版扩展：
+
+```bash
+gemini extensions install https://github.com/klingai-tech/claude-plugin-cn
+```
+
+在 Gemini CLI 中运行 `/mcp auth kling-ai-china-plugin`，用可灵国内版账号授权，再运行 `/mcp list` 查看连接状态。生成图片或视频会消耗该账号的灵感值。国际版账号请安装[国际版扩展](https://github.com/klingai-tech/claude-plugin)。
 
 ### 第一次使用
 
@@ -120,6 +131,8 @@ native MCP OAuth flow. The client needs to support Streamable HTTP and OAuth.
 - **GitHub Copilot CLI**：先运行 `copilot plugin marketplace add klingai-tech/claude-plugin-cn` 添加官方市场，再运行 `copilot plugin install kling-ai-cn@klingai-cn` 安装。
 - **VS Code with Copilot**：[在 VS Code 中安装可灵中国区插件](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dklingai-tech%252Fclaude-plugin-cn%26plugin%3Dkling-ai-cn-plugin)。VS Code 会先请求确认；首次连接时使用中国区可灵账号完成 OAuth 授权。
 - 如果链接无法打开，请在 VS Code 命令面板运行 **Chat: Install Plugin from Source**，输入 `https://github.com/klingai-tech/claude-plugin-cn`。
+
+如果只需要 MCP 连接，可以[在 VS Code 中添加可灵国内版 MCP 服务](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522kling-ai-china%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fklingai.com%252Fmcp%252Fplugin%2522%257D)。在配置预览中核对端点 `https://klingai.com/mcp/plugin` 后安装，首次连接时用国内版账号授权。生成图片或视频会消耗该账号的灵感值。
 
 ## Use
 
