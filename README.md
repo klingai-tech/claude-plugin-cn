@@ -106,6 +106,9 @@ npx skills add https://github.com/klingai-tech/claude-plugin-cn --skill kling-ai
 
 ## Install for local review
 
+For persistent installation, use the marketplace instructions in Quick Start
+above. The paths below are local placeholders, not download links.
+
 Load the plugin directory for one Claude Code session:
 
 ```bash
@@ -118,6 +121,10 @@ Claude Code supports ZIP plugin directories, load it from its local path:
 ```bash
 claude --plugin-dir /absolute/path/to/plugin.zip
 ```
+
+You must supply this archive yourself. The ZIP example does not identify an
+official release asset or imply that an archive for the current manifest version
+is published.
 
 ## Use with Agent Plugins clients
 
