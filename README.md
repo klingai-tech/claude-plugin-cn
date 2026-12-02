@@ -91,6 +91,8 @@ npx skills add https://github.com/klingai-tech/claude-plugin-cn --skill kling-ai
 | `kling-ai-generate-image` | 文生图、图生图、参考图处理、提示词和场景指导 |
 | `kling-ai-generate-video` | 文生视频、图生视频、全能参考、关键帧、受支持的音频输入、动作控制和分镜规划 |
 
+创作请求先经过[统一流程路由](skills/kling-ai/references/workflow-routing.md)：明确要求跳过创作时保留原提示词与已确认设置；同一目标续做时沿用已选流程和版本；新目标在当前中国区连接提供创作目录时查询匹配。远端流程成功加载后接管创作规则，完整工具声明确认无目录，或目录成功查询后无匹配时，使用本地流程；搜索未命中、截断或声明不完整时暂停选路。查询或加载失败会保留进度并报告阻塞，不会自动换流程。授权、实时参数校验、额度检查和单次提交规则始终生效。流程来源、阶段和任务状态保存在当前会话中，不提供独立的跨会话存储。
+
 ## Install for local review
 
 Load the plugin directory for one Claude Code session:
@@ -170,7 +172,10 @@ lower-cost modes when requested. Final settings are shown before submission.
 ```bash
 claude plugin validate . --strict
 claude plugin validate .claude-plugin/plugin.json --strict
+npm test
 ```
+
+`npm run test:routing` exercises the host against a local MCP fixture, including incomplete tool discovery, remote handoff and continuation. It does not create paid Kling tasks; working host model access is required.
 
 Check the frontmatter and bundled links for all three Skills. Run the
 developer portal's directory check for the exact release commit. See the
