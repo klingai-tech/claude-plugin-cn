@@ -6,6 +6,12 @@
 
 [可灵 MCP & CLI 官方使用指南（国内版）](https://klingai.com/app/mcp/guide)
 
+其他 MCP 客户端（Claude、ChatGPT、Codex、Cursor、VS Code、Gemini CLI 等）的分步接入说明，见 [mcp.tc 社区页面](https://mcp.tc/i/kling-ai-china)。
+
+支持 Agent Plugins 的客户端可使用[中国区插件目录页](https://agent-plugins.directory/klingai-tech/kling-ai-cn-plugin)，查看安装方式和清单信息。
+
+[![Kling AI (China) on mcp.tc](https://mcp.tc/i/kling-ai-china/badge.svg)](https://mcp.tc/i/kling-ai-china)
+
 ## 快速开始
 
 ### Claude 网页端和桌面端
@@ -28,6 +34,16 @@ claude
 在 Claude Code 中输入 `/mcp`，选择插件里的 `kling-ai` 服务并点击 **Authenticate**。在浏览器中登录可灵国内版账号并授权，回到 Claude Code 确认连接状态。
 
 Claude Code 2.1.292 及以上版本也可以用 `claude plugin install kling-ai-cn --marketplace klingai-tech/claude-plugin-cn` 一次完成添加市场和安装。
+
+### Qwen Code
+
+Qwen Code 支持把 Claude Code Marketplace 插件安装为扩展：
+
+```bash
+qwen extensions install klingai-tech/claude-plugin-cn:kling-ai-cn
+```
+
+安装后重启 Qwen Code，打开 `/mcp`，用可灵中国区账号为 `kling-ai` 服务完成 OAuth 授权。Qwen Code 会转换插件中的 HTTP MCP 配置，并支持远程 MCP 的 OAuth 发现；生成任务消耗中国区可灵灵感值。详见 [Qwen Code 扩展指南](https://qwenlm.github.io/qwen-code-docs/en/users/extension/introduction/)和 [MCP OAuth 指南](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/)。
 
 ### 第一次使用
 
@@ -100,7 +116,7 @@ native MCP OAuth flow. The client needs to support Streamable HTTP and OAuth.
 ## 在 Copilot CLI 和 VS Code 中安装
 
 - **GitHub Copilot CLI**：先运行 `copilot plugin marketplace add klingai-tech/claude-plugin-cn` 添加官方市场，再运行 `copilot plugin install kling-ai-cn@klingai-cn` 安装。
-- **VS Code with Copilot**：[在 VS Code 中安装可灵中国区插件](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dklingai-tech%252Fclaude-plugin-cn%26plugin%3Dkling-ai-cn)。VS Code 会先请求确认；首次连接时使用中国区可灵账号完成 OAuth 授权。
+- **VS Code with Copilot**：[在 VS Code 中安装可灵中国区插件](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dklingai-tech%252Fclaude-plugin-cn%26plugin%3Dkling-ai-cn-plugin)。VS Code 会先请求确认；首次连接时使用中国区可灵账号完成 OAuth 授权。
 - 如果链接无法打开，请在 VS Code 命令面板运行 **Chat: Install Plugin from Source**，输入 `https://github.com/klingai-tech/claude-plugin-cn`。
 
 ## Use
@@ -183,9 +199,12 @@ To install the full Agent Plugin with its bundled Skills, open **Powers** →
 `https://github.com/klingai-tech/claude-plugin-cn`. Kiro reads the root
 `plugin.json` and `mcp.json`; see the [Kiro install guide](https://kiro.dev/docs/powers/installation/).
 
+
 ### Antigravity CLI
 
-Antigravity CLI can import plugins from an existing Claude Code installation. Install Kling AI CN, then import it into Antigravity:
+**Direct GitHub install:** Install this existing Agent Plugin without a separate marketplace listing by running `agy plugin install https://github.com/klingai-tech/claude-plugin-cn`, then authorize with your China Kling account. The package includes the root `plugin.json`, `mcp.json`, and Skills; generation uses China Kling credits.
+
+Antigravity CLI can also import plugins from an existing Claude Code installation. Install Kling AI CN, then import it into Antigravity:
 
 ```bash
 claude plugin marketplace add klingai-tech/claude-plugin-cn
