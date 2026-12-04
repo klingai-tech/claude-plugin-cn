@@ -46,6 +46,17 @@ qwen extensions install klingai-tech/claude-plugin-cn:kling-ai-cn
 
 安装后重启 Qwen Code，打开 `/mcp`，用可灵中国区账号为 `kling-ai` 服务完成 OAuth 授权。Qwen Code 会转换插件中的 HTTP MCP 配置，并支持远程 MCP 的 OAuth 发现；生成任务消耗中国区可灵灵感值。详见 [Qwen Code 扩展指南](https://qwenlm.github.io/qwen-code-docs/en/users/extension/introduction/)和 [MCP OAuth 指南](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/)。
 
+### Devin Desktop 和 Devin CLI
+
+可从官方仓库安装中国区插件，并使用可灵中国区账号授权 MCP 服务：
+
+```bash
+devin plugins install klingai-tech/claude-plugin-cn
+devin mcp login kling-ai
+```
+
+此插件可用于 Devin Desktop 和 Devin CLI。生成图片或视频会消耗已连接中国区账号的灵感值。详见 [Devin 插件安装文档](https://docs.devin.ai/cli/extensibility/plugins/overview)。
+
 ### Gemini CLI
 
 在终端安装国内版扩展：
