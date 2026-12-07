@@ -58,6 +58,10 @@ gemini extensions install https://github.com/klingai-tech/claude-plugin-cn
 
 在 Gemini CLI 中运行 `/mcp auth kling-ai-china-plugin`，用可灵国内版账号授权，再运行 `/mcp list` 查看连接状态。生成图片或视频会消耗该账号的灵感值。国际版账号请安装[国际版扩展](https://github.com/klingai-tech/claude-plugin)。
 
+### Perplexity
+
+Perplexity 支持从公开 GitHub 仓库导入兼容的 Agent Plugin。在 Perplexity 的 GitHub 插件导入流程中填写 `https://github.com/klingai-tech/claude-plugin-cn`，并按提示使用可灵中国区账号完成 OAuth 授权。图片和视频生成会消耗该账号的灵感值。Global 账号请导入[国际版插件](https://github.com/klingai-tech/claude-plugin)。详见 Perplexity 的 [Agent Plugins 发布说明](https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode)。
+
 ### 第一次使用
 
 - **检查连接** · “帮我查看当前可灵账号、可用模型和灵感值余额。”
