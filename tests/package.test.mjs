@@ -76,7 +76,8 @@ for (const [label, mutate, expected] of [
   ["second MCP connection", (dir) => changeJson(dir, ".mcp.json", (v) => { v.mcpServers.extra = {}; }), /extra/],
   ["wrong marketplace source", (dir) => changeJson(dir, ".claude-plugin/marketplace.json", (v) => { v.plugins[0].source = "../other"; }), /\.\.\/other/],
   ["missing Skill", (dir) => rmSync(join(dir, "skills/kling-ai-generate-video/SKILL.md")), /ENOENT/],
-  ...["skills/kling-ai/references/capability-discovery.md", "skills/kling-ai/references/model-parameters.md", "skills/kling-ai-generate-video/references/model-routing.md"].map((path) => [
+  ["missing audio Skill", (dir) => rmSync(join(dir, "skills/kling-ai-generate-audio/SKILL.md")), /ENOENT/],
+  ...["skills/kling-ai-generate-audio/references/audio-prompting-and-modes.md", "skills/kling-ai/references/capability-discovery.md", "skills/kling-ai/references/model-parameters.md", "skills/kling-ai-generate-video/references/model-routing.md"].map((path) => [
     `missing ${path}`, (dir) => rmSync(join(dir, path)), /missing or unpackaged link/,
   ]),
   ["unpackaged reference", (dir) => {

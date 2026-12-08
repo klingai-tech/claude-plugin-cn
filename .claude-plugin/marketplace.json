@@ -8,7 +8,7 @@
     {
       "name": "kling-ai-cn",
       "source": "./",
-      "description": "Kling AI CN connects Claude to the China service. Generate images from text, edit reference images, or create videos with Kling 4.0 and Kling 4.0 Flash when available to your account. Apply motion control, reuse subjects from your Elements library, and track generation progress in Claude."
+      "description": "可灵 AI 国内版支持在 Claude 中生成或编辑图片、使用可用的可灵 4.0 模型生成视频、控制动作、复用主体，以及使用可灵 Audio 1.0 生成和编辑音频、管理音色并查询任务。"
     }
   ]
 }

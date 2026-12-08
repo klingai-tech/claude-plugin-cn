@@ -7,7 +7,7 @@
       `mcpServers`.
 - [ ] `.mcp.json` registers exactly one HTTP server named `kling-ai` at
       `https://klingai.com/mcp/plugin` (China).
-- [ ] `kling-ai`, `kling-ai-generate-image`, and `kling-ai-generate-video`
+- [ ] `kling-ai`, `kling-ai-generate-image`, `kling-ai-generate-video`, and `kling-ai-generate-audio`
       each have valid `name` and trigger-focused `description` frontmatter.
 - [ ] The main Skill routes creation to the matching generation Skill; all
       cross-Skill links and bundled reference documents resolve.
@@ -17,7 +17,7 @@
 
 ## Behavior
 
-- [ ] All three Skill entry points use the same creative workflow router before
+- [ ] All four Skill entry points use the same creative workflow router before
       applying prompt, scene, model-preference, or quality guidance.
 - [ ] Explicit creative bypass preserves the original prompt and settings, skips
       both local and remote creative processing, and retains execution checks.
@@ -38,6 +38,7 @@
 - [ ] `npm test` and the isolated routing fixture pass; report host model-access failures separately.
 - [ ] Complete tool discovery includes pagination; video capability queries
       include `omni_ref_video` when present, even for pure-text requests.
+- [ ] Audio 1.0 discovery checks the live model, voice IDs, mode and edit eligibility. Downloads use the latest work reference and prepare requested formats sequentially.
 - [ ] Kling 4.0 and Kling 4.0 Flash recommendations match the model returned by
       the current account and honor its video and reference capabilities.
 - [ ] Suggested prompts cover a three-image 8K series with Kling Image 4.0,
@@ -80,7 +81,7 @@
 
 - [ ] `claude plugin validate . --strict` passes.
 - [ ] `claude plugin validate .claude-plugin/plugin.json --strict` passes.
-- [ ] All three Skills have valid YAML frontmatter and bundled links.
+- [ ] All four Skills have valid YAML frontmatter and bundled links.
 - [ ] The submitted plugin directory excludes development scripts and tests.
 - [ ] The packaged ZIP is inspected and contains only the approved files.
 - [ ] A clean Claude Code profile can install, connect, discover the Skill,
