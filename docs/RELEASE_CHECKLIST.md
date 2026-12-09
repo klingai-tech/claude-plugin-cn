@@ -41,7 +41,7 @@
 - [ ] Audio 1.0 discovery checks the live model, voice IDs, mode and edit eligibility. Downloads use the latest work reference and prepare requested formats sequentially.
 - [ ] Kling 4.0 and Kling 4.0 Flash recommendations match the model returned by
       the current account and honor its video and reference capabilities.
-- [ ] Suggested prompts cover a three-image 8K series with Kling Image 4.0,
+- [ ] Suggested prompts cover a three-image series with Kling Image 4.0,
       both 4.0 video variants, motion control, and Element creation in English
       and Chinese.
 - [ ] Continuous image series selection checks that the current account's model
