@@ -1,6 +1,6 @@
 {
   "name": "kling-ai-cn",
-  "version": "1.3.3",
+  "version": "1.4.0",
   "description": "在 Gemini CLI 中使用可灵国内版账号生成图片、视频和音频，并编辑受支持的专业音频作品。",
   "mcpServers": {
     "kling-ai-china-plugin": {
