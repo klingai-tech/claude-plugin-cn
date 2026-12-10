@@ -232,9 +232,15 @@ To install the full Agent Plugin with its bundled Skills, open **Powers** →
 
 ### Antigravity CLI
 
-**Direct GitHub install:** Install this existing Agent Plugin without a separate marketplace listing by running `agy plugin install https://github.com/klingai-tech/claude-plugin-cn`, then authorize with your China Kling account. The package includes the root `plugin.json`, `mcp.json`, and Skills; generation uses China Kling credits.
+可灵国内版的 Google Antigravity 官方插件由 [Antigravity 插件仓库 `cn` 分支](https://github.com/klingai-dev/antigravity-plugin/tree/cn)维护。推荐使用专用插件：
 
-Antigravity CLI can also import plugins from an existing Claude Code installation. Install Kling AI CN, then import it into Antigravity:
+```bash
+git clone --branch cn --single-branch https://github.com/klingai-dev/antigravity-plugin.git antigravity-plugin-cn
+cd antigravity-plugin-cn
+agy plugin install .
+```
+
+Antigravity CLI 也可以直接导入已安装的 Claude Code 插件：
 
 ```bash
 claude plugin marketplace add klingai-tech/claude-plugin-cn
