@@ -50,13 +50,13 @@ qwen extensions install klingai-tech/claude-plugin-cn:kling-ai-cn
 
 ### Gemini CLI
 
-在终端安装国内版扩展：
+可灵国内版的 Gemini CLI 官方扩展由 [Antigravity 插件仓库](https://github.com/klingai-dev/antigravity-plugin/tree/cn)维护。在终端安装：
 
 ```bash
-gemini extensions install https://github.com/klingai-tech/claude-plugin-cn
+gemini extensions install https://github.com/klingai-dev/antigravity-plugin --ref cn
 ```
 
-在 Gemini CLI 中运行 `/mcp auth kling-ai-china-plugin`，用可灵国内版账号授权，再运行 `/mcp list` 查看连接状态。生成图片、视频或音频会消耗该账号的灵感值。国际版账号请安装[国际版扩展](https://github.com/klingai-tech/claude-plugin)。
+在 Gemini CLI 中运行 `/mcp auth kling-ai-china-plugin`，用可灵国内版账号授权，再运行 `/mcp list` 查看连接状态。生成图片、视频或音频会消耗该账号的灵感值。国际版账号请安装 `main` 分支（`gemini extensions install https://github.com/klingai-dev/antigravity-plugin`）。
 
 ### 第一次使用
 
