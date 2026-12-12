@@ -1,6 +1,6 @@
 {
   "name": "kling-ai-cn",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "可灵国内版 Gemini CLI 临时兼容配置；官方 Gemini CLI 扩展由 https://github.com/klingai-dev/antigravity-plugin（cn 分支）维护。",
   "mcpServers": {
     "kling-ai-china-plugin": {
