@@ -86,6 +86,8 @@ gemini extensions install https://github.com/klingai-dev/antigravity-plugin --re
 
 [其他客户端的 MCP 配置和 CLI 命令](https://klingai.com/app/mcp/guide)
 
+如果只需配置远程服务，参照 [Claude Code 的 HTTP 命令和只读验连步骤](https://klingai-developers.github.io/kling-ai-mcp/claude-code-zh.html)。已启用插件时，无需重复添加。
+
 ### 单独安装 Skill
 
 如果你使用 `skills` CLI，可以[单独安装 `kling-ai` Skill](https://www.skills.sh/klingai-tech/claude-plugin-cn/kling-ai)：
