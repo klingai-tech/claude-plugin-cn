@@ -1,0 +1,23 @@
+{
+  "name": "kling-ai-cn",
+  "version": "1.5.3",
+  "description": "可灵 AI 国内版（klingai.com）官方插件：支持可灵 4.5 Preview 长镜头视频、480p 草稿精修 1080p、图片生成与编辑、可灵 Audio 1.0 音画同出、动作控制与主体库复用。",
+  "author": {
+    "name": "KLING AI Pte Ltd"
+  },
+  "homepage": "https://klingai.com/app",
+  "repository": "https://github.com/klingai-tech/claude-plugin-cn",
+  "license": "MIT",
+  "keywords": [
+    "kling",
+    "kling-ai",
+    "claude-code",
+    "image-generation",
+    "video-generation",
+    "audio-generation",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "privacyPolicyUrl": "https://klingai.com/docs/privacy-policy"
+}
