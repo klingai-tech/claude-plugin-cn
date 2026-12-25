@@ -1,6 +1,6 @@
 {
   "name": "kling-ai-cn-claude-plugin",
-  "version": "1.5.5",
+  "version": "1.5.6",
   "private": true,
   "type": "module",
   "description": "🔥 支持可灵 4.5 Preview（3–45 秒电影级音画同出、样片转正片、多图参考）— 可灵 AI 国内版官方 Claude 插件，支持可灵图片 4.0、可灵 4.5 Preview / 4.0 视频、可灵 Audio 1.0 音频、音色与主体库复用及动作控制。",
